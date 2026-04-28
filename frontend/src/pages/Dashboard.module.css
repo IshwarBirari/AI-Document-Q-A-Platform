@@ -1,0 +1,142 @@
+.page { min-height: 100vh; background: #f8f9fa; }
+
+.header {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.brand { font-size: 1.4rem; font-weight: 700; color: #1a1a2e; display: flex; align-items: center; gap: 0.5rem; }
+.brand span { background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+.userInfo { display: flex; align-items: center; gap: 1rem; color: #555; font-size: 0.9rem; }
+
+.logoutBtn {
+  padding: 0.4rem 1rem;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: background 0.2s;
+}
+.logoutBtn:hover { background: #e5e7eb; }
+
+.main { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; }
+
+.uploadSection { margin-bottom: 2.5rem; }
+.uploadSection h2 { font-size: 1.4rem; font-weight: 700; color: #1a1a2e; margin-bottom: 0.25rem; }
+.uploadSection > p { color: #666; margin-bottom: 1rem; font-size: 0.95rem; }
+
+.dropzone {
+  border: 2.5px dashed #c4b5fd;
+  border-radius: 12px;
+  padding: 2.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #faf5ff;
+  color: #555;
+}
+.dropzone:hover { border-color: #667eea; background: #f0f4ff; }
+.dropzone.active { border-color: #667eea; background: #eef2ff; }
+.dropzone.disabled { opacity: 0.6; cursor: not-allowed; }
+.dropzone p { margin: 0.5rem 0; }
+.dropzone span { font-size: 0.8rem; color: #999; }
+
+.uploadIcon { font-size: 2.5rem; margin-bottom: 0.5rem; }
+
+.uploadingState { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+
+.spinner {
+  width: 32px; height: 32px;
+  border: 3px solid #e5e7eb;
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.error {
+  margin-top: 0.75rem;
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  color: #dc2626;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.docsSection h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.count {
+  background: #667eea;
+  color: white;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.empty { text-align: center; color: #999; padding: 3rem; }
+.empty p:first-child { font-size: 3rem; margin-bottom: 0.5rem; }
+
+.docGrid { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.docCard {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+}
+.docCard:hover { border-color: #667eea; box-shadow: 0 4px 12px rgba(102,126,234,0.12); transform: translateY(-1px); }
+
+.docIcon { font-size: 2rem; flex-shrink: 0; }
+
+.docInfo { flex: 1; min-width: 0; }
+.docInfo h3 { font-size: 0.95rem; font-weight: 600; color: #1a1a2e; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 0.35rem; }
+
+.docMeta { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.25rem; }
+.docMeta span { font-size: 0.78rem; color: #888; }
+
+.badge { padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.72rem; font-weight: 600; }
+.badgeReady { background: #d1fae5; color: #065f46; }
+.badgeProcessing { background: #fef3c7; color: #92400e; }
+.badgeError { background: #fee2e2; color: #991b1b; }
+
+.docDate { font-size: 0.78rem; color: #bbb; }
+
+.deleteBtn {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  opacity: 0;
+  padding: 0.4rem;
+  border-radius: 6px;
+  transition: opacity 0.2s, background 0.2s;
+  flex-shrink: 0;
+}
+.docCard:hover .deleteBtn { opacity: 1; }
+.deleteBtn:hover { background: #fee2e2; }

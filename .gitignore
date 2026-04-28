@@ -1,0 +1,9 @@
+New-Item .gitignore -Force
+Set-Content .gitignore ".env
+node_modules/
+target/
+__pycache__/
+*.pyc
+.DS_Store
+*.class
+*.jar"
